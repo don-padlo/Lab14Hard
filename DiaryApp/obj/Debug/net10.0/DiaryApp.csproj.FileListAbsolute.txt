@@ -1,0 +1,15 @@
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\DiaryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\DiaryApp.AssemblyInfoInputs.cache
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\DiaryApp.AssemblyInfo.cs
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\DiaryApp.csproj.CoreCompileInputs.cache
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\DiaryApp.sourcelink.json
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\bin\Debug\net10.0\DiaryApp.exe
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\bin\Debug\net10.0\DiaryApp.deps.json
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\bin\Debug\net10.0\DiaryApp.runtimeconfig.json
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\bin\Debug\net10.0\DiaryApp.dll
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\bin\Debug\net10.0\DiaryApp.pdb
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\DiaryApp.dll
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\refint\DiaryApp.dll
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\DiaryApp.pdb
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\DiaryApp.genruntimeconfig.cache
+C:\Users\ivady\Documents\Lab14_Hard\DiaryApp\obj\Debug\net10.0\ref\DiaryApp.dll
