@@ -12,3 +12,4 @@ C:\Users\ivady\Documents\Lab14_Hard\lab14p\obj\Debug\net10.0\refint\lab14p.dll
 C:\Users\ivady\Documents\Lab14_Hard\lab14p\obj\Debug\net10.0\lab14p.pdb
 C:\Users\ivady\Documents\Lab14_Hard\lab14p\obj\Debug\net10.0\lab14p.genruntimeconfig.cache
 C:\Users\ivady\Documents\Lab14_Hard\lab14p\obj\Debug\net10.0\ref\lab14p.dll
+C:\Users\ivady\Documents\Lab14_Hard\lab14p\obj\Debug\net10.0\lab14p.sourcelink.json
